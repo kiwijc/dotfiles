@@ -4,7 +4,7 @@ ZSH_THEME="ys"
 zstyle ':omz:update' mode auto
 zstyle ':omz:update' frequency 7
 zstyle ':omz:update' verbose minimal
-plugins=(git)
+plugins=(git zsh-autosuggestions)
 source $ZSH/oh-my-zsh.sh
 export LANG=en_US.UTF-8
 export EDITOR='nano'
